@@ -1,0 +1,6 @@
+streamlit
+opencv-python
+numpy
+pillow
+plotly
+openai>=1.40.0
